@@ -16,4 +16,4 @@ Lecture notes on **special relativity**, covering its physical foundations, Lore
 5. **Exercises** — Worked problems in relativistic kinematics, collisions, Compton scattering, and particle beams.
 6. **Appendix** — A historical timeline, elements of group theory, Einstein's light-box thought experiment, and an introduction to general relativity.
 
-The PDF also includes references and suggestions for further reading. The table of contents *inside the PDF* provides links to individual sections.
+The document includes references and suggestions for further reading.
